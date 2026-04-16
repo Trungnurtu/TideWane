@@ -11,7 +11,7 @@
 > Descend into the depths. Slay sea creatures, harvest PSI energy, and defeat 25 epic bosses across 5 ocean zones.
 
 
-[![GitHub](https://img.shields.io/github/v/release/yourusername/tidewane?style=for-the-badge)](https://github.com/yourusername/tidewane/releases)
+[![GitHub](https://img.shields.io/github/v/release/yourusername/tidewane?style=for-the-badge)](https://github.com/Trungnurtu/TideWane/releases/tag/Release)
 
 
 </div>
